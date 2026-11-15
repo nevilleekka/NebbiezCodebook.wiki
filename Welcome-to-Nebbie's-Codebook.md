@@ -1,5 +1,3 @@
-# Nebbie's Notebook
-
 Nebbie's Notebook is an online IDE dedicated to C# and .NET meant to offer a **High-Availability** and ** High-Reliablility** coding platform meant for interview sess. It provides ready-to-run development environments hosted in:
 
 1. Your browser
