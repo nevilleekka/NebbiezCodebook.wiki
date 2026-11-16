@@ -34,4 +34,7 @@ Nebbie's Notebook is designed for all types of coders, with a primary focus on c
 
 ## Availability
 
+Current Link:
+nebbiezcodebook-gwb6hggeepbxacau.westus3-01.azurewebsites.net
+
 The platform will be available at [nebbiezcodebook.com](https://nebbiezcodebook.com) in the near future. A Nebbie Docker image will also be provided for installation in your Docker environment.
